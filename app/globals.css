@@ -32,3 +32,7 @@ body {
 .campo-texto {
     @apply bg-gray-200 p-2 m-2 rounded-md;
 }
+
+button {
+    @apply bg-blue-700 text-white hover:bg-blue-500 rounded-md p-2 m-2;
+}
